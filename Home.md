@@ -8,6 +8,9 @@ First finish date: 30 November:
 ## Possible new features
 
 1. Dropdown main menu
+2. Icons for menu
+3. RSS feed
+4. Search function
 2. Auto placement of images?
 3. Contact form
 4. Comments section
