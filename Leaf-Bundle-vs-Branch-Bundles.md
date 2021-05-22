@@ -4,7 +4,7 @@ Here are the two likely ways. The first means the url will only need to be `/hor
 
 The second means the horseshoe home page will be a leaf bundle and contain images and other resources.
 
-The best way IS THE FIRST WAY. Images and other files for the first page would be stored at the same level as `_index.md`. That would be a branch bundle. Simples.
+The best way IS THE FIRST WAY. Images and other files for the first page would be stored at the same level as `_index.md`. That would be a branch bundle. Simples. See [the docs](https://gohugo.io/content-management/page-bundles/).
 
 /Horseshoe/
 
