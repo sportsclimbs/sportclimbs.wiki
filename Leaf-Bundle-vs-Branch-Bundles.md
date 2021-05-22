@@ -4,7 +4,8 @@ Here are the two likely ways. The first means the url will only need to be `/hor
 
 The second means the horseshoe home page will be a leaf bundle and contain images and other resources.
 
-Horseshoe
+/Horseshoe/
+
   ⊢ _index.md homepage
   
   ⊢ /access/index.md
@@ -15,7 +16,7 @@ Horseshoe
 
 or:
 
-Horseshoe
+/Horseshoe/
   ⊢ /home/index.md
 
   ⊢ /access/index.md
