@@ -7,19 +7,19 @@ The second means the horseshoe home page will be a leaf bundle and contain image
 Horseshoe
   ⊢ _index.md homepage
   
-  ⊢ /access
+  ⊢ /access/index.md
   
-  ⊢ /firstpage
+  ⊢ /firstpage/index.md
   
-  ⊢ /next page
+  ⊢ /next page/index.md
 
 or:
 
 Horseshoe
-  ⊢ /home
+  ⊢ /home/index.md
 
-  ⊢ /access
+  ⊢ /access/index.md
 
-  ⊢ /firstpage
+  ⊢ /firstpage/index.md
 
-  ⊢ /nextpage
+  ⊢ /nextpage/index.md
