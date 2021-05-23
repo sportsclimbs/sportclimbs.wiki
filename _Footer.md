@@ -1,1 +1,1 @@
-See [current test site](https://sportclimbs.netlify.app/)
+See [current test site](https://sportclimbs.netlify.app/) | [Hugo docs](https://gohugo.io/)
