@@ -9,6 +9,10 @@ Home page
       -- sectors / topos (#Horseshoe Main Wall, Toilet Sector, Upper Tier)
 ```
 
+These 'types' are listed below. There are also several variables used to define pages: `layout` and `type` *crag*
+
+This is confusing and needs sorting out.
+
 
 ### Regional pages
 
