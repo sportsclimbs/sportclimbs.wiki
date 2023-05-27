@@ -1,1 +1,1 @@
-See [current test site](https://sportclimbs.netlify.app/) | [sportsclimbs.co.uk](http://www.sportsclimbs.co.uk/) | [Hugo docs](https://gohugo.io/) | [Map Coordinates](https://epsg.io/)
+See [current test site](https://sportclimbs.netlify.app/) | [sportclimbs.uk](http://www.sportclimbs.uk/) | [Hugo docs](https://gohugo.io/) | [Map Coordinates](https://epsg.io/)
