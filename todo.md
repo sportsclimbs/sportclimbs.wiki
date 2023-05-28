@@ -1,4 +1,24 @@
-## To Do
+## To Dos
+
+General priority is split between most popular pages AND worst mistakes.
+
+
+### May/June 2023
+
+1. Cheedale crags
+   1. Moving Buttress - no topo
+   2. Nettle Buttress topo 1
+   3. Max Buttress
+   4. Rhubarb
+   5. Runyons
+   6. First lift ?? where is it?
+2. ~~Split Rubicon into multiple pages~~
+3. Lammergeyer Buttress needs a topo
+4. WIKI https://github.com/sportsclimbs/sportclimbs.wiki.git
+
+
+
+
 
 1. Find out why coordinates on Leaflet JS are out from coords on https://epsg.io.
 2. LPT map is showing 

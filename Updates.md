@@ -1,13 +1,101 @@
-## updates May 20th 2023
+## 2023
 
-1. Racetrack Playa
-   - 2 new topos added. 
-   - Redid topo no. 3 adding Man on a Mission.
-   - Converted to multiline, 2 column format.
-2. Two and a Half Sister
-   - new topo
-   - convert page to markdown and two column layout
-3. Horseshoe
+### updates May/June ??
+
+1. Two Tier:
+   1. index page converted to markdown. Minor edits of the layout sections. Added a *conditions* paragraph.
+   2. 5 new topos for Thoth area, Malnutrition, Main Wall LH & RH and Upper Tier.
+   3. Trying out new route paragraph layout.
+2.  Cheedale Long Wall, 
+    - Long Wall left - redone the topo.
+    - Long Wall right: Redone the topo and updated routes and descriptions.
+3.  The Nook: redone the topo and route descriptions. Added FA's.
+4.  Embankment: redid all 3 topos, Added last two routes on Embankment Left. New layout for routes.
+5.  Majorca Buttress WCJ. New topo, convert to markdown, column layout, multiline route descriptions.
+6.  Darlton
+    - new image train crash
+    - new page for Main wall
+    - 2 column layout, multiline routes, new stars
+7.  Staden Quarry: 
+    - all pages convert to markdown
+    - 2 column layout
+    - multiline layout
+    - Anvil Wall: new bigger topo
+8.  Foxhole topo redone. Page converted to markdown, column layout and multiline layout.
+9. Stoney West topo to 2 column, multiline layout.
+10. Rhubarb buttress to multiline layout.
+11. Dogs Dinner 
+   1. convert to markdown. 
+   2. Multiline route layout. 
+   3. Approach, conditions and character sections added
+12. The Third Lift - convert to markdown, column layout and multiline layout.
+13. Chee Tor Central are to markdown, columns layout, multiline layout.
+14. Cheedale approaches - minor edits / updates
+15. The Cornice - minor edits to approach section. New stars
+16. Powerplant sector. Fixed a typo and added italics to route names in the text.
+17. hugo up to v 0.112.3
+18. Ugly Wall: column layout, markdown, multiline layout.
+19. Witches Point: pages converted to markdown, column layout, multiline layout
+20. Devonshire Buttress to markdown and multiline layout routes
+21. Stoney Valley index page to markdown.
+22. Cheedale index page to markdown.
+23. Caretaker Darkness Walls to 2 column layout and multiline route descriptions.
+24. Masson Lees index page to markdown.
+25. Cawdor index page to markdown
+26. Colehill index page to markdown
+27. Helicopter index page to markdown
+28. Stoney Wood index page to markdown
+29. Turkey Dip index page to markdown
+30. Millers Dale index page to markdown
+31. Ravenstor index page to markdown
+32. Playstation Buttress (MIllers Dale) to 2 column layout and multiline route descriptions.
+33. Ergonomic Buttress (MIllers Dale) to 2 column layout and multiline route descriptions.
+34. Wolfscote Dale to markdown, 2 column layout and multiline route descriptions.
+35. Moat Buttress WCJ - new star layout
+36. Rubicion all sectors: - new star layout
+37. Max Buttress index page to markdown
+38. Peak index page to markdown
+39. Raven Tor Graded list edit - red stars and photo fix.
+40. SE Wales limestone index page to markdown
+41. Deep Rake topo to 2 column layout, new stars, multiline layout
+42. Dinas rock index page to markdown
+43. Pant Quarry index page to markdown
+44. Taffs Well Main index page to markdown
+45. SE Sandstone index page to markdown
+46. Horseshoe all sectors apart from the Top Quarry: 2 column layout, new stars, multiline layout
+47. Minchin index page to markdown
+48. Kilnsey index page to markdown
+49. Nettle Buttress:
+    1. index page to markdown
+    2. topo page two column, multiline layout
+50. Devils Gorge all pages to markdown, multiline, new stars
+51. Deep Dale: all pages to markdown, two column layout, multiline routes
+52. Cowdale: all pages to markdown, two column layout, multiline routes
+53. Plum Buttress to markdown, new stars, multiline layout
+54. Bend Tor to markdown, new stars, multiline layout
+55. High Tor Right to markdown, new stars, multiline layout
+56. Long Tor Quarry to markdown, new stars, multiline layout
+57. Lorry Park Quarry to markdown, new stars, multiline layout
+58. Masson Lees to new stars, capitalized descriptions
+59. Stoney Wood to markdown, new stars, multiline layout
+60. Blue Lagoon topo pages to markdown, new stars, multiline layout
+61. Slaley new stars
+62. Colehill topo pages to markdown, 2 column layout, new stars, multiline layout
+63. Arm Lees topo to 2 column layout, new stars, multiline layout
+64. Darlton 2. 2 column layout, new stars, multiline layout
+65. WCJ Central buttress - all topos to markdown, 2 columns, multiline and new stars
+66. WCJ Cornice - topos to markdown, 2 columns, multiline and new stars
+67. WCJ Lammergeyer - new stars
+68. WCJ Church - new stars
+69. WCJ Swamp Wall - new stars
+70. Bradwell Dale. 2 column layout, new stars, multiline layout
+71. Blackwell Halt. convert to markdown, 2 column layout, new stars, multiline layout
+72. Blatent Buttress. convert to markdown, 2 column layout, new stars, multiline layout
+73. Pindale: 2 column layout, new stars, multiline layout
+
+### updates May 20th 2023
+
+1. Horseshoe
    - Heart buttress - New topo and multiline route descriptions.
    - Cave & toilet areas split into separate pages
    - capitalized toilet area routes and added missing route *Wipe it Clean*.
@@ -16,77 +104,84 @@
    - Added name titles to each Top Quarry topo (eg Star Trek Wall).
    - Androids Walls renamed Androids Sector. Descriptions capitalized. Marked debolted routes
    - LH Walls - marked debolted routes in the descriptions.
-4. Goddards
+2. Goddards
    - New topo for weasel sector and redid the weasel gully topo.
    - Sunshine Wall changed to Sunshine area with new topos and routes covering the Upper, Middle and Lower tiers. 
+3. Racetrack Playa
+   - 2 new topos added. 
+   - Redid topo no. 3 adding Man on a Mission.
+   - Converted to multiline, 2 column format.
+4. Two and a Half Sister
+   - new topo
+   - convert page to markdown and two column layout
 
-## UDPDATES May 16th
+### UDPDATES May 16th 2023
 
-1. Horseshoe Upper Tier: capitalized descriptions and some star formatting that was out.
-2. Horsehoe Androids Wall to 2 column layout.
-3. Horsehoe Africa Walls to 2 column layout.
-4. Cheedale Cornice: reversed the sector order so it goes L to R
-5. Cheedale Cornice main page converted to markdown
-6. Chee Tor: set order so sectors are listed from L to R.
-7. Chee Tor: changed layout page to markdown
-8. Cheedale Dogs Dinner: 2 column layout
-9. Cheedale Embankment: all pages to markdown, 2 column layout
-10. Long wall to 2 column layout and topos to markdown
-11. Plum Buttress to 2 column layout
-12. Rhubarb buttress - fixed formatting error. Topo to 2 column layout
-13. Runyons topo to markdown and 2 column layout
-14. Second lift topo to markdown and 2 column layout
-15. The Nook to markdown and 2 column layout
-16. The Sidings to markdown and 2 column layout
-17. Cheedale Two Tier - all 4 topos to markdown format and 2 column layout
-18. The Cheedale Cornice - new diagram for crag layout plan
-19. The Cheedale Cornice - 2 new topos for Armblaster sector
-20. The Cheedale Cornice - 2 new topos for The River sector
-21. The Cheedale Cornice - new topo for Clarion Call sector
-22. The Cheedale Cornice - new topo for Powerplant sector
-23. The Cheedale Cornice - new topo for Cosmo sector
-24. Cheedale approaches edited.
-25. Cheedale Cornice main page converted to markdown and approaches added.
-26. Embankment main page converted to markdown and updated.
-27. Church Buttress WCJ: converted to markdown, 2 column layout. Multiline route descriptions and capitalized
-28. Lammergeyer WCJ: 2 column layout multiline descriptions
-29. Moat Buttress WCJ: 2 column layout multiline descriptions
-30. Swamp Wall WCJ: convert to markdown, 2 coulumn layout
-31. Rubicon: 
+1.  The Cheedale Cornice - new diagram for crag layout plan
+2.  The Cheedale Cornice - 2 new topos for Armblaster sector
+3.  The Cheedale Cornice - 2 new topos for The River sector
+4.  The Cheedale Cornice - new topo for Clarion Call sector
+5.  The Cheedale Cornice - new topo for Powerplant sector
+6.  The Cheedale Cornice - new topo for Cosmo sector
+7.  Rubicon: 
     - converted to markdown, 2 column layout. Multiline route descriptions and capitalized
     - Split topos into multiple pages
     - new intro page with new images, history, approach and access notes
     - added first ascents to routes
-32. Darlton Two: JA, Sandy and Chunky butt converted to markdown, 2 column layout
-33. Horseshoe Africa 
+8.  Horseshoe Africa 
     - converted to markdown
     - completely redone with 2 new topos with more routes and a layout photo.
-34. Horsehoe lefhand walls. Multiline descriptions and proper stars.
+9.  Horsehoe lefhand walls. Multiline descriptions and proper stars.
+10. Horseshoe Upper Tier: capitalized descriptions and some star formatting that was out.
+11. Horsehoe Androids Wall to 2 column layout.
+12. Horsehoe Africa Walls to 2 column layout.
+13. Cheedale Cornice: reversed the sector order so it goes L to R
+14. Cheedale Cornice main page converted to markdown
+15. Chee Tor: set order so sectors are listed from L to R.
+16. Chee Tor: changed layout page to markdown
+17. Cheedale Dogs Dinner: 2 column layout
+18. Cheedale Embankment: all pages to markdown, 2 column layout
+19. Long wall to 2 column layout and topo pages to markdown
+20. Plum Buttress to 2 column layout
+21. Rhubarb buttress - fixed formatting error. Topo to 2 column layout
+22. Runyons topo to markdown and 2 column layout
+23. Second lift topo to markdown and 2 column layout
+24. The Nook to markdown and 2 column layout
+25. The Sidings to markdown and 2 column layout
+26. Cheedale Two Tier - all 4 topo pages to markdown format and 2 column layout
+27. Cheedale approaches edited.
+28. Cheedale Cornice main page converted to markdown and approaches added.
+29. Embankment main page converted to markdown and updated.
+30. Church Buttress WCJ: converted to markdown, 2 column layout. Multiline route descriptions and capitalized
+31. Lammergeyer WCJ: 2 column layout multiline descriptions
+32. Moat Buttress WCJ: 2 column layout multiline descriptions
+33. Swamp Wall WCJ: convert to markdown, 2 coulumn layout
+34. Darlton Two: JA, Sandy and Chunky butt converted to markdown, 2 column layout
 35. Goddards - convert to markdown and 2 column, multiline layouts.
 
-## UPDATES May 2nd.
+### UPDATES May 2nd 2023
 
-1. Third Sister page changed to markdown and fixed images and captions.
-2. Added public transport options for Stoney Valley
-3. Added Darlton 1, Horsethief, Sunshine Wall and Deep Rake to the Stoney Valley map
-4. Golden Wall, Stoney - converted to markdown and added a 2 column layout.
-5. Darlton 2 lower tier left changed to markdown and 2 column format.
-6. Updated SASS maths function for snow effect
-7. Slaley Brook - Streaming wall given it's own page. All topo pages converted to markdown with 2 column layout
-8. NEW TOPO Smalldale crystal wall
-9.  Smalldale pages converted to markdown
-10. NEW TOPO for Smalldale Main Wall
-11. NEW TOPO for Smalldale Going Straight wall
-12. Pindale topo page - changed to 2 column layout
-13. Horseshoe The Slabs - converted to markdown and 2 column layout.
-14. Horseshoe Upper Tier Left / west - changed to markdown and minor reformatting. (change name to West at some point and change layout images)
-15. 4 NEW TOPOS for Horseshoe Upper Tier -  and double column layout.
+1.  4 NEW TOPOS for Horseshoe Upper Tier -  and double column layout.
+2. NEW TOPO Smalldale crystal wall
+3.  Smalldale pages converted to markdown
+4.  NEW TOPO for Smalldale Main Wall
+5.  NEW TOPO for Smalldale Going Straight wall
+6.  Slaley Brook - Streaming wall given it's own page. All topo pages converted to markdown with 2 column layout
+7. Third Sister page changed to markdown and fixed images and captions.
+8. Added public transport options for Stoney Valley
+9. Added Darlton 1, Horsethief, Sunshine Wall and Deep Rake to the Stoney Valley map
+10. Golden Wall, Stoney - converted to markdown and added a 2 column layout.
+11. Darlton 2 lower tier left changed to markdown and 2 column format.
+12. Updated SASS maths function for snow effect
+13. Pindale topo page - changed to 2 column layout
+14. Horseshoe The Slabs - converted to markdown and 2 column layout.
+15. Horseshoe Upper Tier Left / west - changed to markdown and minor reformatting. (change name to West at some point and change layout images)
 16. Masson Lees - topo pages to markdown and 2 column layout
 
 
 
 
-## UPDATES April 10 2023
+### UPDATES April 10 2023
 
 1. Added routes to Harpur Hill
 2. Horseshoe: split Heart and Gouranga into separate pages
@@ -99,9 +194,9 @@
 9. Horeshoe Upper Tier Far Left topo correction
 
 
+## 2022
 
-
-## UPDATES mid-Aug 2022
+### UPDATES mid-Aug 2022
 
 1. HH Pool Wall - made the numbers on the topo clearer
 2. TODO: New exclusion topo
@@ -127,7 +222,7 @@
 22. New topo for Sit Down. Crag is now on 2 pages with a new map added too.
 23. New search page to quickly find a crag.
 
-## UPDATES 6 Aug 2022
+### UPDATES 6 Aug 2022
 
 1. Colehill Hamster wall - topo redrawn w missing route Farty Towels, converted to Markdown
 2. NE and Shaw quarries added to Matlock area.
@@ -149,7 +244,7 @@
 
 
 
-## UPDATES for July 8th 2022
+### UPDATES for July 8th 2022
 
 1. Raven Tor added new route Southern Hooligan and added to graded list.
 2. Swapped routes at HH dark side RH: 11 is 'Wild OLIVE' (6B+)* AND ROUTE 12 IS 'Gorignak' 
@@ -166,9 +261,9 @@
 
 
 
-## UPDATES for May 31st 2022
+### UPDATES for May 31st 2022
 
-~~1. New topo for HH Darkside right~~
+1. ~~New topo for HH Darkside right~~
 2. 3 new topos for Darkness Walls replacing the old, low res one.
 3. Caretaker -Arch Walls changed to markdown format and spelling corrections.
 4. New crag: Tyddyn Hywel
