@@ -10,19 +10,30 @@
     - Long Wall left - redone the topo.
     - Long Wall right: Redone the topo and updated routes and descriptions.
 3.  The Nook: redone the topo and route descriptions. Added FA's.
-4.  Embankment: redid all 3 topos, Added last two routes on Embankment Left. New layout for routes.
-5.  Majorca Buttress WCJ. New topo, convert to markdown, column layout, multiline route descriptions.
+4.  Foxhole (Gower)
+    - to markdown
+    - completely re-drawn topo with double the number routes.
+    - new route descriptions.
+    - access page deleted and info moved to index page
+    - Leaflet map page added.
+5. Watch House (Gower)
+    - Pages to markdown, column layout, multiline, coloured stars
+    - Moved all info text to the index page
+    - Redrawn Watch House East topo with 3 new lines added.  
+    - Redrawn Watch House Slab topo.
+    - Renamed Watch House topo to Watch House Slab
+5.  Embankment Cheedale: redid all 3 topos, Added last two routes on Embankment Left. New layout for routes.
 6.  Darlton
     - new image train crash
     - new page for Main wall
     - 2 column layout, multiline routes, new stars
-7.  Staden Quarry: 
+7.  Majorca Buttress WCJ. New topo, convert to markdown, column layout, multiline route descriptions.
+8.  Staden Quarry: 
     - all pages convert to markdown
     - 2 column layout
     - multiline layout
     - Anvil Wall: new bigger topo
-8.  Foxhole topo redone. Page converted to markdown, column layout and multiline layout.
-9. Stoney West topo to 2 column, multiline layout.
+9.  hugo up to v 0.112.5
 10. Rhubarb buttress to multiline layout.
 11. Dogs Dinner 
    1. convert to markdown. 
@@ -33,7 +44,7 @@
 14. Cheedale approaches - minor edits / updates
 15. The Cornice - minor edits to approach section. New stars
 16. Powerplant sector. Fixed a typo and added italics to route names in the text.
-17. hugo up to v 0.112.3
+17. Stoney West topo to 2 column, multiline layout.
 18. Ugly Wall: column layout, markdown, multiline layout.
 19. Witches Point: pages converted to markdown, column layout, multiline layout
 20. Devonshire Buttress to markdown and multiline layout routes
@@ -92,6 +103,8 @@
 71. Blackwell Halt. convert to markdown, 2 column layout, new stars, multiline layout
 72. Blatent Buttress. convert to markdown, 2 column layout, new stars, multiline layout
 73. Pindale: 2 column layout, new stars, multiline layout
+74. Smalldale: new stars, minor route description edits
+
 
 ### updates May 20th 2023
 
