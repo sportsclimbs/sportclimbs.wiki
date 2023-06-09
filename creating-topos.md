@@ -43,6 +43,12 @@ For these reasons colours are limited to just 3 meanings.
 **Overhangs**. Apart from marking the line of a route, lines can also draw attention and highlight rock features, specifically overhangs. 
 
 
+### Colours
+
+Here is a palette for line colours. The black is #181818. The colour to it's left is the colour of the content box on the site when overlaying the plain backgound.
+
+![Site colours for topos](img/colours-1-small.png "sample a colour with the browsers colour picker to save in a palette.")
+
 ### Numbers
 
 Numbers are used to signify the routes. The size is important here and are difficul to to get right. The difficulty is that one image is used on anything from huge desktop screens to mobile devices. Too big and they're ugly and can overpower the image. Too small and they're difficult to read on small screens.
