@@ -11,7 +11,7 @@ Globally
  3. Search bar integrated on every page
  4. Back to top/bottom nav
  5. next/previous button on each topo page
- 6. weather apps for different areas. Try yourweather.co.uk (custom colours, nice layout etc.)
+ 6. weather app for different areas (Buxton, Matlock, Stoney etc.). Try yourweather.co.uk (custom colours, nice layout etc.). See Feature page for an example.
 
 The Gower
  1. Oxwich layout is confusing. Is climbing even still allowed here?

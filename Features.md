@@ -8,4 +8,6 @@ Coordinates can be found at https://epsg.io/  but they didn't seem to be quite a
 
 ## Weather widget
 
-![Weather settings for yourweather.co.uk widget](/img/your-weather.png "from yourweather.co.uk")
+![Weather settings for yourweather.co.uk widget](img/your-weather.png "from yourweather.co.uk")
+
+From [Your Weather.co.uk](https://yourweather.co.uk)
