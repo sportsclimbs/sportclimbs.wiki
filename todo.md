@@ -5,6 +5,20 @@ General priority is split between most popular pages AND worst mistakes.
 
 ### May/June 2023
 
+Globally
+ 1. Make sidebar nav with .Ancestors
+ 2. Drop down main menu
+ 3. Search bar integrated on every page
+ 4. Back to top/bottom nav
+ 5. next/previous button on each topo page
+ 6. weather apps for different areas. Try yourweather.co.uk (custom colours, nice layout etc.)
+
+The Gower
+ 1. Oxwich layout is confusing. Is climbing even still allowed here?
+ 2. ~~Black Wall 2 column layout doesn't work.~~ (was a list page)
+ 3. Rhossili upper needs checking
+ 4. Mermaid Wall new topo
+
 1. Cheedale crags
    1. Moving Buttress - no topo
    2. Nettle Buttress topo 1

@@ -2,83 +2,105 @@
 
 ## June
 
+Lots: 
+
 1. Witches Point:
-   1. New topos including new routes for Stone Wings, Dunraven and Witches Cave.
-2. Removed Craig Arthur access page coz nothing of use on it. Just the layout image which was on the index page.
-3. Independence Quarry: pages to markdown, 2 column layout, multiline routes and new stars.
-4. Fixed format issue on The Gap index page.
-5. cwmcarn to column layout.
-6. Dryfyn topos to 2 column, multiline layout
-7. Llandarcy index page formatting problem fixed.
-8. Sirhowy pages to markdown, 2 column, multiline layout & new stars.
-9.  Tirpentwys pages to markdown, 2 column, multiline layout & new stars.
-10. Tyle-y-Coch pages to markdown, 2 column, multiline layout & new stars.
-11. Cwmaman pages to markdown, 2 column, multiline layout & new stars.
-12. Llanbradach pages to markdown, 2 column, multiline layout & new stars.
-13. The Gap. Updated with new routes, pages to markdown, 2 column, multiline layout & new stars.
-14. Moving Buttress to markdown, multiline, 2 column and new stars
-15. Runyons to multiline and new stars.
-16. Taddington to multiline, and new stars.
-17. Ashwood Dale Ravine to markdown, multiline, 2 column and new stars
-18. Stoney M to 2 columns, multiline, and new stars.
-19. The Balcony (Stoney Valley) to markdown, multiline, 2 column and new stars
-20. Headstone Viaduct to markdown, multiline, 2 column and new stars
-20. WCJ Two Tier to markdown, multiline, 2 column and new stars
-21. Ravens Tor Access page to markdown.
-22. Blue Yonder to markdown, multiline, 2 column and new stars
-23. Turkey Dip to markdown, multiline, 2 column and new stars
-24. Matlock index page to markdown
-25. Pant Quarry to markdown, multiline, 2 column and new stars
-26. Dinas Rock to markdown, multiline, 2 column and new stars. Extra page added for Cave Crag.
-27. Taffs Well to markdown, multiline, 2 column and new stars. 
-28. Craig Arthur to markdown, multiline, 2 column and new stars. 
-29. Craig Arthur: NEW layout map.
-30. Monks Buttress to markdown, multiline, 2 column and new stars. 
-31. Pinfold South to markdown, multiline, 2 column and new stars. 
-32. Pinfold North to markdown, multiline, 2 column and new stars. 
-33. Twilight to markdown, multiline, 2 column and new stars. 
-34. Compact Wall to markdown, multiline, 2 column and new stars. 
-34. DM Walls to markdown, multiline, 2 column and new stars. 
-34. Fudd Walls to markdown, multiline, 2 column and new stars. 
-34. Impact Walls to markdown, multiline, 2 column and new stars. 
-35. Monkshead Walls to markdown, multiline, 2 column and new stars. 
-36. Over Yr Walls to markdown, multiline, 2 column and new stars. 
-36. Suspect Walls to markdown, multiline, 2 column and new stars. 
-37. Worlds End to markdown, multiline, 2 column and new stars. 
-38. Llanymynech:
+   - 6 new topos including 
+   - 2 new crags; Folded Walls and Witches Cave
+   - new crag layout map
+   - combined the access page with the index page.
+   - new routes added Stone Wings, Dunraven.
+2. Harpur Hill
+   1. All pages now in markdown, 
+3. Removed Craig Arthur access page coz nothing of use on it. Just the layout image which was on the index page.
+4.  Harpur Hill 
+    - New topos for the Playground.
+    - index page, Pool Wall, Sumo Sector, Sanctuary: all to markdown, 2 column, multiline, new stars
+    - all pages to multiline, 2 column format and new stars.
+    - minor edits of route descriptions.
+    - minor edits of approach, character, conditions and layout sections
+5. Ramsgrove approach map redrawn.
+6. Blue Yonder approach map redrawn.
+7.  Masson Lees 
+    - approach page to markdown
+    - new layout map
+    - new topos for overhanging wall
+    - new topo for red wall
+8. Debolted and rebolted routes now have coloured symbols red and green respectively. Debolted route descriptions are in grey.
+9.  Independence Quarry: pages to markdown, 2 column layout, multiline routes and new stars.
+10. Fixed format issue on The Gap index page.
+11. cwmcarn to column layout.
+12. The Darren - combined approach and index pages.
+13. Cwmaman - combined approach and index pages.
+14. Dryfyn topos to 2 column, multiline layout
+15. Llandarcy index page formatting problem fixed.
+16. Sirhowy pages to markdown, 2 column, multiline layout & new stars.
+17. Tirpentwys pages to markdown, 2 column, multiline layout & new stars.
+18. Tyle-y-Coch pages to markdown, 2 column, multiline layout & new stars.
+19. Cwmaman pages to markdown, 2 column, multiline layout & new stars.
+20. Llanbradach pages to markdown, 2 column, multiline layout & new stars.
+21. The Gap. Updated with new routes, pages to markdown, 2 column, multiline layout & new stars.
+22. Moving Buttress to markdown, multiline, 2 column and new stars
+23. Runyons to multiline and new stars.
+24. Taddington to multiline, and new stars.
+25. Ashwood Dale Ravine to markdown, multiline, 2 column and new stars
+26. Stoney M to 2 columns, multiline, and new stars.
+27. The Balcony (Stoney Valley) to markdown, multiline, 2 column and new stars
+28. Headstone Viaduct to markdown, multiline, 2 column and new stars
+29. WCJ Two Tier to markdown, multiline, 2 column and new stars
+30. Ravens Tor Access page to markdown.
+31. Blue Yonder to markdown, multiline, 2 column and new stars
+32. Turkey Dip to markdown, multiline, 2 column and new stars
+33. Matlock index page to markdown
+34. Pant Quarry to markdown, multiline, 2 column and new stars
+35. Dinas Rock to markdown, multiline, 2 column and new stars. Extra page added for Cave Crag.
+36. Taffs Well to markdown, multiline, 2 column and new stars. 
+37. Craig Arthur to markdown, multiline, 2 column and new stars. 
+38. Craig Arthur: NEW layout map.
+39. Monks Buttress to markdown, multiline, 2 column and new stars. 
+40. Pinfold South to markdown, multiline, 2 column and new stars. 
+41. Pinfold North to markdown, multiline, 2 column and new stars. 
+42. Twilight to markdown, multiline, 2 column and new stars. 
+43. Compact Wall to markdown, multiline, 2 column and new stars. 
+44. DM Walls to markdown, multiline, 2 column and new stars. 
+45. Fudd Walls to markdown, multiline, 2 column and new stars. 
+46. Impact Walls to markdown, multiline, 2 column and new stars. 
+47. Monkshead Walls to markdown, multiline, 2 column and new stars. 
+48. Over Yr Walls to markdown, multiline, 2 column and new stars. 
+49. Suspect Walls to markdown, multiline, 2 column and new stars. 
+50. Worlds End to markdown, multiline, 2 column and new stars. 
+51. Llanymynech:
     1.  to markdown, multiline, 2 column and new stars. 
     2.  added a map for navigtion.
-39. Chee Tor to markdown, multiline, 2 columns and new stars
-40. Rhubarb Buttress index to markdown
-41. Helicopter Quarry to markdown, multiline, 2 column and new stars. 
-43. The Gallery (N Wales) to markdown, multiline, 2 column and new stars. All N Wales crags now in markdown!!!
-44. Caretaker Quarry:
+52. Chee Tor to markdown, multiline, 2 columns and new stars
+53. Rhubarb Buttress index to markdown
+54. Helicopter Quarry to markdown, multiline, 2 column and new stars. 
+55. The Gallery (N Wales) to markdown, multiline, 2 column and new stars. All N Wales crags now in markdown!!!
+56. Caretaker Quarry:
     1. to markdown, multiline, 2 column and new stars. 
     2. Removed access/layout and back wall pages. Now all on the index page
     3. Added an interactive map
     4. Fixed broken links from the Back Wall layout section
-45. Smalldale left wall
+57. Smalldale left wall
      1. to markdown, 2 columns, multiline, new stars.
      2. 3 new topos inc renumbering, minor text edit.
-46. Cawdor:
+58. Cawdor:
     - to markdown, 2 columns, multiline and stars
     - New layout map
     - ordered crags from L to R
     - added interactive map
-47. Dovedale
+59. Dovedale
     1. All pages to markdown, 2 column layout, multiline and stars
     2. New map for Raven's Tor  
-48. Moss Rake to markdown, multiline, 2 column and new stars. 
-49. Blackwell Halt index page to markdown
-50. Slaley index page to markdown
-51. Buxton area index page to markdown
-52. Harpur Hill 
-    - index page, Pool Wall, Sumo Sector, Sanctuary: all to markdown, 2 column, multiline, new stars
-    - all pages to multiline, 2 column format and new stars.
-53. Masson Lees approach page to markdown
-54. Link check. Fixed or removed broken links. 
-55. Ban-y-Gor - all crags to markdown, 2 columns, multiline, new stars
-55. SE Sandstone - all crags to markdown, 2 columns, multiline, new stars
+60. Moss Rake to markdown, multiline, 2 column and new stars. 
+61. Blackwell Halt index page to markdown
+62. Slaley index page to markdown
+63. Buxton area index page to markdown
+64. Link check. Fixed or removed broken links. 
+65. Ban-y-Gor - all crags to markdown, 2 columns, multiline, new stars
+66. SE Sandstone - all crags to markdown, 2 columns, multiline, new stars
+67. The Gower - all crags to markdown, 2 columns, multiline, new stars
+68. Raven Tor (miller-dale) - multiline, new stars
 
 ## 31 May
 
